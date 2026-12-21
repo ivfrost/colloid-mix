@@ -17,9 +17,10 @@ changes or adds on top of it.
   normalised into crisp 16 px viewBoxes so the panel matches Quick Settings. The scalable
   Settings icon reuses Colloid's thin symbolic cog instead of Colloid's embedded-PNG app
   icon.
-- **Colloid base mappings.** Projects folder states intentionally use stock Colloid
-  generic folder artwork (and the generic folder replaces Colloid's badged Projects folder)
-  so the large folder icons match the rest of the theme.
+- **Stock Colloid substitutions.** A few existing Colloid icons are remapped rather than
+  newly designed: the generic Colloid folder replaces Colloid's badged Projects folder and
+  supplies its open states, and Colloid's thin symbolic cog is used as the scalable
+  Settings app icon in place of Colloid's embedded-PNG gear.
 - **Custom originals.**
   - Projects sidebar glyph: hand-redrawn, pixel-hinted 1 px pen-and-set-square drafting
     motif.
