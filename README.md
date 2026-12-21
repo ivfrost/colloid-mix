@@ -1,52 +1,49 @@
 # Colloid Mix
 
-An overlay for [Colloid](https://github.com/vinceliuice/Colloid-icon-theme) on GNOME.
-Colloid stays installed as the base theme; this repo contains only the files that the mix
-changes or adds on top of it.
+An icon overlay for [Colloid](https://github.com/vinceliuice/Colloid-icon-theme) on GNOME.
+Colloid-Dark and Colloid-Light remain installed as the base themes.
+This repository contains only the SVG files that the overlay replaces or adds.
 
 ![Sample of the mix and custom icons](docs/sample.png)
 
-## What changes over Colloid
+## Contents
 
-- **Yaru symbolic overrides.** Most of the overlay is thin 16 px linework from Yaru,
-  layered over Colloid for places, actions, status, settings categories, and app symbols
-  (including the refreshed weather symbols). This gives the Shell, Nautilus, and apps one
-  consistent line weight.
-- **Colloid-derived Shell adjustments.** Top-bar Wi-Fi, audio, Bluetooth, night light,
-  airplane mode, shutdown, and related status icons are Colloid's 22/24 px shapes
-  normalised into crisp 16 px viewBoxes so the panel matches Quick Settings.
-- **Custom originals.**
-  - Projects folder: the custom pen-and-set-square glyph centered on Colloid's blue
-    folder shell in the same subtle tint as the stock folder badges, with the set-square
-    diagonal smoothed out for the large size.
-  - Screenshot icon: custom SVG with a three-corner frame arrangement and a
-    Colloid-line camera, mapped to the screenshot action and app icon names.
+- **Yaru symbolic overrides.** Thin 16 px linework from Yaru for actions, apps, categories,
+  devices, emblems, mimetypes, places, settings categories, and status icons. The status
+  set includes refreshed weather symbols. These icons set the line weight for GNOME Shell,
+  Nautilus, and libadwaita apps.
+- **Colloid-derived status icons.** Top-bar status icons such as Wi-Fi, audio, Bluetooth,
+  night light, airplane mode, and shutdown. The shapes come from Colloid at 22/24 px and
+  use 16 x 16 viewBoxes for the GNOME Shell panel.
+- **Custom Projects folder icon.** A pen-and-set-square emblem on the Colloid folder shell.
+  The emblem uses the same tint as the stock Colloid folder badges. The set-square diagonal
+  is smoothed for the scalable size. The symbolic folder-projects icon uses the original
+  pixel-hinted glyph.
+- **Custom Screenshot icon.** A three-corner frame layout with a Colloid-line camera. The
+  overlay maps it to the screenshot action names and app icon names.
 
-Stock Colloid files are not bundled in this overlay; the Caffeine cups and Settings icons
-use the base theme's own artwork.
+Files absent from `dark/` and `light/` come from the installed Colloid theme.
 
 ## Design notes
 
-- **16 px first.** Symbolic glyphs are kept on a 16 x 16 grid with tight crops instead of
-  inheriting 22/24 px padding; the Shell's 16 px panel then renders the same weight as the
-  rest of the mix.
-- **Dark and light stay in sync.** Every override exists twice: `dark/` for Colloid-Dark
-  and `light/` for Colloid-Light. Symbolic fills are `#dedede` / `#363636`.
-- **Match the base, then diverge deliberately.** Colloid-shaped elements stay in Colloid's
-  visual language; the custom Projects folder reuses Colloid's folder shell with its own
-  emblem, while Projects and Screenshot keep the same thin stroke weight and geometry.
+- Symbolic glyphs use a 16 x 16 grid with tight crops. They do not use the 22/24 px padding
+  of the upstream files.
+- Each override has two variants. `dark/` targets Colloid-Dark and uses `#dedede` symbolic
+  fills. `light/` targets Colloid-Light and uses `#363636` symbolic fills.
+- Colloid-derived icons keep the Colloid shapes. The custom Projects and Screenshot icons
+  use the same thin stroke weight and geometry as the rest of the mix.
 
 ## Install
 
-Requires Colloid-Dark and Colloid-Light in
+The install script requires Colloid-Dark and Colloid-Light in
 `${XDG_DATA_HOME:-$HOME/.local/share}/icons`.
 
-```sh
-./install.sh
-```
+1. Open a terminal in the repository root.
+2. Run `./install.sh`.
 
-The script copies the overlay files over the installed Colloid themes and refreshes their
-icon caches. Re-run it after updating the repo. To undo, reinstall Colloid.
+The script copies the overlay files over the installed Colloid themes and refreshes the
+icon caches. Run the script again after updating the repository. To remove the overlay,
+reinstall Colloid.
 
 ## Layout
 
@@ -57,5 +54,5 @@ light/   overlay for Colloid-Light
 
 ## Credits and licenses
 
-See [CREDITS.md](CREDITS.md). Project code and original SVG additions are
-GPL-3.0-or-later; imported icons remain under their upstream licenses.
+See [CREDITS.md](CREDITS.md). The project code and original SVG files use
+GPL-3.0-or-later. Imported icons keep their upstream licenses.
