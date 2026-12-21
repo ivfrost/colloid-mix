@@ -8,5 +8,6 @@ respective authors and are distributed under their upstream licenses.
   <https://github.com/vinceliuice/Colloid-icon-theme>
 - **Yaru** by the Ubuntu Yaru team — symbolic linework overrides.
   <https://github.com/ubuntu/yaru>
-- **Adwaita Icon Theme** by GNOME — original Projects drafting motif that the custom
-  sidebar glyph redraws. <https://gitlab.gnome.org/GNOME/adwaita-icon-theme>
+- **Adwaita Icon Theme** by GNOME — original Projects drafting motif and power-profile
+  leaf, scale, and speedometer motifs that the custom icons redraw.
+  <https://gitlab.gnome.org/GNOME/adwaita-icon-theme>

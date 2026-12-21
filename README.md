@@ -21,6 +21,9 @@ This repository contains only the SVG files that the overlay replaces or adds.
   pixel-hinted glyph.
 - **Custom Screenshot icon.** A three-corner frame layout with a Colloid-line camera. The
   overlay maps it to the screenshot action names and app icon names.
+- **Custom power mode icons.** Thin 1 px adaptations of the Adwaita power-saver leaf,
+  balanced scale, and performance speedometer motifs for the power-profile status names,
+  including RTL and xsi aliases.
 
 Files absent from `dark/` and `light/` come from the installed Colloid theme.
 
