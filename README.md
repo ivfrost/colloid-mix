@@ -14,21 +14,14 @@ changes or adds on top of it.
   consistent line weight.
 - **Colloid-derived Shell adjustments.** Top-bar Wi-Fi, audio, Bluetooth, night light,
   airplane mode, shutdown, and related status icons are Colloid's 22/24 px shapes
-  normalised into crisp 16 px viewBoxes so the panel matches Quick Settings. The scalable
-  Settings icon reuses Colloid's thin symbolic cog instead of Colloid's embedded-PNG app
-  icon.
-- **Stock Colloid substitutions.** A few existing Colloid icons are remapped rather than
-  newly designed: the generic Colloid folder replaces Colloid's badged Projects folder and
-  supplies its open states, and Colloid's thin symbolic cog is used as the scalable
-  Settings app icon in place of Colloid's embedded-PNG gear.
-- **Custom originals.**
+  normalised into crisp 16 px viewBoxes so the panel matches Quick Settings. - **Custom originals.**
   - Projects sidebar glyph: hand-redrawn, pixel-hinted 1 px pen-and-set-square drafting
     motif.
   - Screenshot icon: custom SVG with a three-corner frame arrangement and a
     Colloid-line camera, mapped to the screenshot action and app icon names.
 
-Stock Colloid files that already exist in the base theme are not bundled in this overlay
-(for example the Caffeine cups and the Settings symbolic cog symlinks).
+Stock Colloid files are not bundled in this overlay; the Caffeine cups, Settings icons, and
+Projects folder use the base theme's own artwork.
 
 ## Design notes
 
