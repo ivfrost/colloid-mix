@@ -1,0 +1,99 @@
+#!/bin/sh
+# Install the Colloid Mix overlay over Colloid-Dark and Colloid-Light.
+set -eu
+
+self=$0
+if command -v readlink >/dev/null 2>&1; then
+    resolved=$(readlink -f -- "$self" 2>/dev/null || true)
+    [ -n "$resolved" ] && self=$resolved
+fi
+root=$(CDPATH= cd -- "$(dirname -- "$self")" && pwd)
+
+NO_PATH=0
+BIN_DIR=""
+COMMAND=""
+
+die() {
+    echo "colloid-mix: error: $*" >&2
+    exit 1
+}
+
+usage() {
+    cat <<'EOF'
+Colloid Mix: an icon overlay for Colloid-Dark and Colloid-Light on GNOME.
+
+Usage:
+  colloid-mix install                Copy the overlay into Colloid-Dark and Colloid-Light
+  colloid-mix install --bin-dir DIR  Install the `colloid-mix` command in DIR instead of ~/.local/bin
+  colloid-mix install --no-path      Do not install the `colloid-mix` command into PATH
+  colloid-mix --help                 Show this help
+
+Colloid-Dark and Colloid-Light must exist in ${XDG_DATA_HOME:-$HOME/.local/share}/icons.
+EOF
+}
+
+while [ $# -gt 0 ]; do
+    case "$1" in
+        install|apply) COMMAND="install" ;;
+        --no-path) NO_PATH=1 ;;
+        --bin-dir)
+            [ $# -ge 2 ] && [ -n "$2" ] || die "--bin-dir needs a directory"
+            BIN_DIR=$2
+            shift
+            ;;
+        --bin-dir=*)
+            BIN_DIR=${1#*=}
+            [ -n "$BIN_DIR" ] || die "--bin-dir needs a directory"
+            ;;
+        -h|--help) usage; exit 0 ;;
+        --*) die "unknown option '$1' (use --help)" ;;
+        *) die "unknown command '$1' (use --help)" ;;
+    esac
+    shift
+done
+
+if [ -z "$COMMAND" ]; then
+    usage
+    exit 0
+fi
+
+icons_dir="${XDG_DATA_HOME:-$HOME/.local/share}/icons"
+
+for variant in dark light; do
+    if [ "$variant" = light ]; then
+        theme="Colloid-Light"
+    else
+        theme="Colloid-Dark"
+    fi
+    target_root="$icons_dir/$theme"
+    if [ ! -d "$target_root" ]; then
+        echo "Missing $target_root; install Colloid first." >&2
+        exit 1
+    fi
+    find "$root/$variant" -type f -name '*.svg' | while IFS= read -r src; do
+        rel=${src#"$root/$variant/"}
+        target="$target_root/$rel"
+        [ -d "$(dirname -- "$target")" ] || continue
+        cp "$src" "$target"
+        chmod 644 "$target"
+    done
+    if command -v gtk-update-icon-cache >/dev/null 2>&1; then
+        gtk-update-icon-cache -q -f -t "$target_root" 2>/dev/null || true
+    fi
+done
+
+if [ "$NO_PATH" -eq 0 ]; then
+    bindir=${BIN_DIR:-"$HOME/.local/bin"}
+    if mkdir -p "$bindir"; then
+        ln -sfn "$self" "$bindir/colloid-mix"
+        case ":$PATH:" in
+            *":$bindir:"*) ;;
+            *) echo "colloid-mix: warning: $bindir is not in PATH; add it to run 'colloid-mix' from anywhere" >&2 ;;
+        esac
+        echo "installed command: $bindir/colloid-mix"
+    else
+        echo "colloid-mix: warning: could not create $bindir; skipping the colloid-mix command" >&2
+    fi
+fi
+
+echo "Installed Colloid Mix into Colloid-Dark and Colloid-Light."
