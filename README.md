@@ -14,7 +14,8 @@ changes or adds on top of it.
   consistent line weight.
 - **Colloid-derived Shell adjustments.** Top-bar Wi-Fi, audio, Bluetooth, night light,
   airplane mode, shutdown, and related status icons are Colloid's 22/24 px shapes
-  normalised into crisp 16 px viewBoxes so the panel matches Quick Settings. - **Custom originals.**
+  normalised into crisp 16 px viewBoxes so the panel matches Quick Settings.
+- **Custom originals.**
   - Projects sidebar glyph: hand-redrawn, pixel-hinted 1 px pen-and-set-square drafting
     motif.
   - Screenshot icon: custom SVG with a three-corner frame arrangement and a
