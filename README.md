@@ -16,9 +16,9 @@ changes or adds on top of it.
   airplane mode, shutdown, and related status icons are Colloid's 22/24 px shapes
   normalised into crisp 16 px viewBoxes so the panel matches Quick Settings.
 - **Custom originals.**
-  - Projects folder: custom pen-and-set-square emblem drawn over Colloid's blue folder
-    shell (closed and open scalable icons), matching the hand-redrawn, pixel-hinted 1 px
-    Projects sidebar glyph.
+  - Projects folder: smooth vector pen-and-set-square emblem centered on Colloid's blue
+    folder shell in the same subtle tint as the stock folder badges (closed and open
+    scalable icons), matching the hand-redrawn 1 px Projects sidebar glyph.
   - Screenshot icon: custom SVG with a three-corner frame arrangement and a
     Colloid-line camera, mapped to the screenshot action and app icon names.
 
