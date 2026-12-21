@@ -44,9 +44,9 @@ The install command requires Colloid-Dark and Colloid-Light in
 1. Open a terminal in the repository root.
 2. Run `./colloid-mix install`.
 
-Running `colloid-mix` without arguments shows the help text. The install command copies
-the overlay files over the installed Colloid themes and refreshes the icon caches. It also
-links the `colloid-mix` command into `~/.local/bin`. Use `--bin-dir DIR` together with
+The install command copies the overlay files over the installed Colloid themes and
+refreshes the icon caches. It also links the `colloid-mix` command into `~/.local/bin`.
+Use `--bin-dir DIR` together with
 `install` to use another directory. Use `--no-path` to skip the command link. Run the
 command again after updating the repository. To remove the overlay, reinstall Colloid.
 
