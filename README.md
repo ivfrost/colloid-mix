@@ -16,13 +16,14 @@ changes or adds on top of it.
   airplane mode, shutdown, and related status icons are Colloid's 22/24 px shapes
   normalised into crisp 16 px viewBoxes so the panel matches Quick Settings.
 - **Custom originals.**
-  - Projects sidebar glyph: hand-redrawn, pixel-hinted 1 px pen-and-set-square drafting
-    motif.
+  - Projects folder: custom pen-and-set-square emblem drawn over Colloid's blue folder
+    shell (closed and open scalable icons), matching the hand-redrawn, pixel-hinted 1 px
+    Projects sidebar glyph.
   - Screenshot icon: custom SVG with a three-corner frame arrangement and a
     Colloid-line camera, mapped to the screenshot action and app icon names.
 
-Stock Colloid files are not bundled in this overlay; the Caffeine cups, Settings icons, and
-Projects folder use the base theme's own artwork.
+Stock Colloid files are not bundled in this overlay; the Caffeine cups and Settings icons
+use the base theme's own artwork.
 
 ## Design notes
 
@@ -32,8 +33,8 @@ Projects folder use the base theme's own artwork.
 - **Dark and light stay in sync.** Every override exists twice: `dark/` for Colloid-Dark
   and `light/` for Colloid-Light. Symbolic fills are `#dedede` / `#363636`.
 - **Match the base, then diverge deliberately.** Colloid-shaped elements stay in Colloid's
-  visual language; the custom Projects and Screenshot icons keep the same thin stroke
-  weight while using their own drafting and framing geometry.
+  visual language; the custom Projects folder reuses Colloid's folder shell with its own
+  emblem, while Projects and Screenshot keep the same thin stroke weight and geometry.
 
 ## Install
 
