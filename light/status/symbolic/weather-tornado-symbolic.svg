@@ -1,6 +1,11 @@
-<svg viewBox="0 0 16 16" width="16" height="16" version="1.1" xmlns="http://www.w3.org/2000/svg">
- <style id="current-color-scheme" type="text/css">.ColorScheme-Text {
-        color:#363636;
-      }</style>
- <path d="M3.5 4.002a.499.499 0 1 0 0 1h9a.499.499 0 1 0 0-1h-9zm1.5 2a.499.499 0 1 0 0 1h6a.499.499 0 1 0 0-1H5zm1.5 2a.499.499 0 1 0 0 1h5a.499.499 0 1 0 0-1h-5zm.5 2a.499.499 0 1 0 0 1h2.5a.499.499 0 1 0 0-1H7zm0 2a.499.499 0 1 0 0 1h.5a.499.499 0 1 0 0-1H7z" class="ColorScheme-Text" fill="currentColor"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#363636; }</style>
+ <g class="ColorScheme-Text">
+ <g fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M13.94 4.06A5.86 1.97 0 1 1 9.12 2.06"/>
+  <path d="M3.94 8.44A17.82 17.82 0 0 0 12 8.44"/>
+  <path d="M6.75 11.88A10.94 10.94 0 0 0 10.69 11.62"/>
+  <path d="M6.25 14.78A10.94 10.94 0 0 0 8.4 14.98"/>
+ </g>
+</g>
 </svg>

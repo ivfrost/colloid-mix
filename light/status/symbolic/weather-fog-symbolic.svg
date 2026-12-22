@@ -1,10 +1,10 @@
-<svg viewBox="0 0 16 16" width="16" height="16" version="1.1" xmlns="http://www.w3.org/2000/svg">
- <style id="current-color-scheme" type="text/css">.ColorScheme-Text {
-        color:#363636;
-      }</style>
- <path d="m8 2c-1.8364 0-3.3667 1.2018-3.9375 2.8438-1.7231 0.21836-3.0625 1.6745-3.0625 3.457 0 0.62044 0.17582 1.1939 0.45898 1.6992h13.348c0.11962-0.31151 0.19336-0.64638 0.19336-1 0-1.5464-1.2544-2.8008-2.8008-2.8008 0-2.3195-1.8797-4.1992-4.1992-4.1992z" class="ColorScheme-Text" fill="currentColor"/>
- <path d="m1.5833 11h5.8333a0.58333 0.5 0 0 1 0.58334 0.5 0.58333 0.5 0 0 1-0.58334 0.5h-5.8333a0.58333 0.5 0 0 1-0.58334-0.5 0.58333 0.5 0 0 1 0.58334-0.5" class="ColorScheme-Text" fill="currentColor"/>
- <path d="m10.571 11h2.8571a0.57142 0.5 0 0 1 0.57143 0.5 0.57142 0.5 0 0 1-0.57143 0.5h-2.8571a0.57142 0.5 0 0 1-0.57143-0.5 0.57142 0.5 0 0 1 0.57143-0.5" class="ColorScheme-Text" fill="currentColor"/>
- <path d="m2.4901 13h1.0066a0.50329 0.5 0 0 1 0.50329 0.5 0.50329 0.5 0 0 1-0.50329 0.5h-1.0066a0.50329 0.5 0 0 1-0.5033-0.5 0.50329 0.5 0 0 1 0.5033-0.5" class="ColorScheme-Text" fill="currentColor"/>
- <path d="m5.6 13h7.8a0.6 0.5 0 0 1 0.60001 0.5 0.6 0.5 0 0 1-0.60001 0.5h-7.8a0.6 0.5 0 0 1-0.6-0.5 0.6 0.5 0 0 1 0.6-0.5z" class="ColorScheme-Text" fill="currentColor"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#363636; }</style>
+ <g class="ColorScheme-Text">
+ <g fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.35">
+  <path d="M1 4C1.838 4 2.462 2 3.3 2C4.138 2 4.762 4 5.6 4C6.438 4 7.062 2 7.9 2C8.738 2 9.362 4 10.2 4C11.038 4 11.662 2 12.5 2C13.338 2 13.962 4 14.8 4"/>
+  <path d="M1 9C1.838 9 2.462 7 3.3 7C4.138 7 4.762 9 5.6 9C6.438 9 7.062 7 7.9 7C8.738 7 9.362 9 10.2 9C11.038 9 11.662 7 12.5 7C13.338 7 13.962 9 14.8 9"/>
+  <path d="M1 14C1.838 14 2.462 12 3.3 12C4.138 12 4.762 14 5.6 14C6.438 14 7.062 12 7.9 12C8.738 12 9.362 14 10.2 14C11.038 14 11.662 12 12.5 12C13.338 12 13.962 14 14.8 14"/>
+ </g>
+</g>
 </svg>

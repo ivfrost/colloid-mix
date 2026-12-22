@@ -11,8 +11,15 @@ This repository contains only the SVG files that the overlay replaces or adds.
 - **Yaru symbolic overrides.** Thin 16 px linework from Yaru for actions, apps, categories,
   devices, emblems, mimetypes, places, settings categories, and status icons. These icons
   set the line weight for GNOME Shell, Nautilus, and libadwaita apps.
-- **WhiteSur weather symbols.** Symbolic weather status icons from WhiteSur on 16 x 16
-  viewBoxes, with accent colors kept for freezing rain, severe alert, and missing data.
+- **Adwaita-derived weather symbols.** Thirteen core weather status icons (clear, cloud,
+  fog, overcast, alert, showers, snow, storm, tornado, windy) redrawn from Adwaita's
+  weather set as 1 px rounded-stroke linework on 16 x 16 viewBoxes. The geometry is
+  re-tuned for the thinner stroke: sharp corners follow the arcs that form them, occluded
+  parts tuck close to the shape in front, and rays, drops, and curls keep their extents
+  with rounded caps.
+- **Extended weather symbols.** Weather status names that Adwaita's symbolic set does not
+  define stay on the WhiteSur symbols, with accent colors kept for freezing rain and
+  missing data.
 - **Colloid-derived status icons.** Top-bar status icons such as Wi-Fi, audio, Bluetooth,
   night light, airplane mode, and shutdown. The shapes come from Colloid at 22/24 px and
   use 16 x 16 viewBoxes for the GNOME Shell panel.
@@ -36,6 +43,9 @@ Files absent from `dark/` and `light/` come from the installed Colloid theme.
   fills. `light/` targets Colloid-Light and uses `#363636` symbolic fills.
 - Colloid-derived icons keep the Colloid shapes. The custom Projects and Screenshot icons
   use the same thin stroke weight and geometry as the rest of the mix.
+- Weather symbols use 1 px strokes with rounded caps and joins. Corners follow the paths
+  that meet there, and shapes are adjusted so the lighter stroke still reads clearly at
+  16 px.
 
 ## Install
 
