@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:gpa="https://www.gtk.org/grappa" width="16" height="16" viewBox="0 0 16 16" gpa:version="1" gpa:state="0" gpa:state-names="outline empty">
+ <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#dedede; }</style>
+ <path d="M8 .99L3 1.947V5.625C3 7.84 3.687 9.006 5.621 10.088L8 11.42L10.379 10.088C12.313 9.006 13 7.84 13 5.625V1.947Z" fill="none" stroke="currentColor" gpa:stroke="foreground" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="ColorScheme-Text" style="fill:none !important" />
+ <circle cx="8" cy="13.75" r="1.5" fill="none" stroke="currentColor" gpa:stroke="foreground" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="ColorScheme-Text" style="fill:none !important" />
+ <path d="M2.5 13.75H6.5M9.5 13.75H13.5" fill="none" stroke="currentColor" gpa:stroke="foreground" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="ColorScheme-Text" style="fill:none !important" />
+</svg>
