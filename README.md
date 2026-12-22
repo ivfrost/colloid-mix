@@ -11,22 +11,16 @@ This repository contains only the SVG files that the overlay replaces or adds.
 - **Yaru symbolic overrides.** Thin 16 px linework from Yaru for actions, apps, categories,
   devices, emblems, mimetypes, places, settings categories, and status icons. These icons
   set the line weight for GNOME Shell, Nautilus, and libadwaita apps.
-- **Adwaita-derived weather symbols.** Thirteen core weather status icons (clear, cloud,
-  fog, overcast, alert, showers, snow, storm, tornado, windy) redrawn from Adwaita's
-  weather set as 1 px rounded-stroke linework on 16 x 16 viewBoxes. The geometry is
-  re-tuned for the thinner stroke: sharp corners follow the arcs that form them, occluded
-  parts tuck close to the shape in front, and rays, drops, and curls keep their extents
-  with rounded caps.
-- **Extended weather symbols.** Weather status names that Adwaita's symbolic set does not
-  define stay on the WhiteSur symbols, with accent colors kept for freezing rain and
-  missing data.
+- **Adwaita weather symbols.** Thirteen symbolic weather status icons (clear, cloud, fog,
+  overcast, alert, showers, snow, storm, tornado, windy) from Adwaita, as 1 px rounded
+  strokes on 16 x 16 viewBoxes.
+- **Extended weather symbols.** WhiteSur symbols for weather status names outside
+  Adwaita's symbolic set.
 - **Colloid-derived status icons.** Top-bar status icons such as Wi-Fi, audio, Bluetooth,
   night light, airplane mode, and shutdown. The shapes come from Colloid at 22/24 px and
   use 16 x 16 viewBoxes for the GNOME Shell panel.
-- **Adwaita VPN status icon.** The shield-and-key `network-vpn` symbol redrawn from
-  Adwaita at a thinner 1 px outline weight, drawn on the 16 x 16 pixel grid as filled
-  paths so it matches the other top-bar status icons. The connecting and error-state VPN
-  variants stay on the Colloid shapes.
+- **Adwaita VPN status icon.** Adwaita's shield-and-key `network-vpn` symbol as 1 px
+  filled outline paths on a 16 x 16 viewBox. The other VPN states come from Colloid.
 - **Custom Projects folder icon.** A pen-and-set-square emblem on the Colloid folder shell.
   The emblem uses the same tint as the stock Colloid folder badges. The set-square diagonal
   is smoothed for the scalable size. The symbolic folder-projects icon uses the original
@@ -47,9 +41,7 @@ Files absent from `dark/` and `light/` come from the installed Colloid theme.
   fills. `light/` targets Colloid-Light and uses `#363636` symbolic fills.
 - Colloid-derived icons keep the Colloid shapes. The custom Projects and Screenshot icons
   use the same thin stroke weight and geometry as the rest of the mix.
-- Weather symbols use 1 px strokes with rounded caps and joins. Corners follow the paths
-  that meet there, and shapes are adjusted so the lighter stroke still reads clearly at
-  16 px.
+- Weather symbols use 1 px strokes with rounded caps and joins on a 16 x 16 grid.
 
 ## Install
 
