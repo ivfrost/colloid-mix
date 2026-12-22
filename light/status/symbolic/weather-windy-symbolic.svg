@@ -1,10 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:gpa="https://www.gtk.org/grappa" width="16" height="16" viewBox="0 0 16 16" gpa:version="1" gpa:state="0" gpa:state-names="outline empty">
  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#363636; }</style>
- <g class="ColorScheme-Text">
- <g fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M0.5 5H5.41A1.44 1.44 0 1 0 4.392 2.542"/>
-  <path d="M0.5 8H12.7A2.54 2.54 0 1 0 10.231 4.863"/>
-  <path d="M0.5 11H9.97A1.94 1.94 0 1 1 8.484 14.187"/>
- </g>
-</g>
+ <path d="M0.5 5H5.41A1.44 1.44 0 1 0 4.392 2.542" fill="none" stroke="currentColor" gpa:stroke="foreground" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="ColorScheme-Text" style="fill:none !important" />
+ <path d="M0.5 8H12.7A2.54 2.54 0 1 0 10.231 4.863" fill="none" stroke="currentColor" gpa:stroke="foreground" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="ColorScheme-Text" style="fill:none !important" />
+ <path d="M0.5 11H9.97A1.94 1.94 0 1 1 8.484 14.187" fill="none" stroke="currentColor" gpa:stroke="foreground" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="ColorScheme-Text" style="fill:none !important" />
 </svg>
