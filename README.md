@@ -9,9 +9,10 @@ This repository contains only the SVG files that the overlay replaces or adds.
 ## Contents
 
 - **Yaru symbolic overrides.** Thin 16 px linework from Yaru for actions, apps, categories,
-  devices, emblems, mimetypes, places, settings categories, and status icons. The status
-  set includes refreshed weather symbols. These icons set the line weight for GNOME Shell,
-  Nautilus, and libadwaita apps.
+  devices, emblems, mimetypes, places, settings categories, and status icons. These icons
+  set the line weight for GNOME Shell, Nautilus, and libadwaita apps.
+- **WhiteSur weather symbols.** Symbolic weather status icons from WhiteSur on 16 x 16
+  viewBoxes, with accent colors kept for freezing rain, severe alert, and missing data.
 - **Colloid-derived status icons.** Top-bar status icons such as Wi-Fi, audio, Bluetooth,
   night light, airplane mode, and shutdown. The shapes come from Colloid at 22/24 px and
   use 16 x 16 viewBoxes for the GNOME Shell panel.
