@@ -23,6 +23,9 @@ This repository contains only the SVG files that the overlay replaces or adds.
 - **Colloid-derived status icons.** Top-bar status icons such as Wi-Fi, audio, Bluetooth,
   night light, airplane mode, and shutdown. The shapes come from Colloid at 22/24 px and
   use 16 x 16 viewBoxes for the GNOME Shell panel.
+- **Adwaita VPN status icons.** The stock Adwaita shield-and-key `network-vpn` symbols
+  for the active, acquiring, disabled, disconnected, and no-route states, adapted to the
+  filled top-bar style on a 16 x 16 viewBox.
 - **Custom Projects folder icon.** A pen-and-set-square emblem on the Colloid folder shell.
   The emblem uses the same tint as the stock Colloid folder badges. The set-square diagonal
   is smoothed for the scalable size. The symbolic folder-projects icon uses the original
